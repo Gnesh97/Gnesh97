@@ -1,10 +1,19 @@
-# Hi, I'm Gnesh97
+# Hey, I'm gnesh
 
-Developer based in Istanbul building **server-authoritative FiveM systems** (Lua 5.4, NUI, QBCore / Qbox / ESX / standalone) and **Python research & automation tools**.
+Systems, game, and full-stack developer based in **Istanbul**. Building native **Rust** graphics & desktop apps, **server-authoritative FiveM** infrastructure, **TypeScript** platforms, and **Python** research & automation tools.
+
+[![X (Twitter)](https://img.shields.io/badge/X-@Gnesh99-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Gnesh99)
+[![Location](https://img.shields.io/badge/Location-Istanbul-blue?style=flat-square)](#)
 
 ---
 
 ## Featured Public Projects
+
+### Native Systems & Graphics
+
+| Repository | Focus | Stack |
+|---|---|---|
+| [`gnsh-play`](https://github.com/Gnesh97/gnsh-play) | Native Windows x64 PS5 Remote Play client with D3D11/D3D12/Vulkan rendering, HDR10, DualSense USB haptics, KB+M mapping, and raw MKV capture | Rust |
 
 ### FiveM City Infrastructure & Operations Ecosystem
 
@@ -31,8 +40,18 @@ Developer based in Istanbul building **server-authoritative FiveM systems** (Lua
 
 ---
 
+## Private Lab & Active R&D
+
+- **3D Survival Card Game (`gnsh-surv`)** — Turn-based 3D tabletop survival card game built with Godot 4.7 & GDScript.
+- **Flight Intelligence Platform (`gnsh-flight`)** — TypeScript monorepo combining a Hono API, Drizzle ORM, Expo mobile app, and ONNX Runtime ML.
+- **Local Media Studio (`gnsh-yt`)** — Chrome Manifest V3 extension paired with a FastAPI, `yt-dlp`, and FFmpeg backend.
+- **FiveM Control Plane & Tooling (`gnsh-city`, `gnsh-uvim`)** — Unified `city_core` orchestrator and interactive NUI inspection tools.
+
+---
+
 ## Core Tech Stack
 
-- **FiveM & Game Systems:** Lua 5.4, FiveM Server/Client Architecture, NUI (HTML/CSS/JS/TypeScript/Vite), `oxmysql`
-- **Frameworks & Integrations:** QBCore, Qbox, ESX Legacy, `ox_lib`, `ox_inventory`, `ox_target`, `qb-target`
-- **Backend & Data:** Python, SQLite / MySQL, Automated Contract & Unit Testing, GitHub Actions CI
+- **Systems & Graphics:** Rust, Windows x64 (D3D11 / D3D12 / Vulkan, HDR10), C#
+- **Web & Full-Stack:** TypeScript, Hono, Drizzle ORM, Vite, React Native (Expo), Node.js
+- **FiveM & Game Dev:** Lua 5.4, Server-Authoritative Architecture, NUI, QBCore / Qbox / ESX Legacy, `oxmysql`, Godot 4.7 (GDScript)
+- **Data, ML & Automation:** Python, FastAPI, ONNX Runtime, SQLite / MySQL, Automated Testing, GitHub Actions CI
