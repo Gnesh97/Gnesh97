@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="214" viewBox="0 0 432 214" fill="none">
+  <rect x="0.5" y="0.5" width="431" height="213" rx="14" fill="#14161b" stroke="#262a33"/>
+
+  <!-- Visual top band: minimal cashflow chart -->
+  <rect x="16" y="16" width="400" height="82" rx="10" fill="#0d0e11" stroke="#262a33"/>
+  <line x1="36" y1="80" x2="290" y2="80" stroke="#262a33" stroke-width="1"/>
+  <rect x="44"  y="56" width="24" height="24" rx="4" fill="#27303f"/>
+  <rect x="82"  y="46" width="24" height="34" rx="4" fill="#2e3b4e"/>
+  <rect x="120" y="52" width="24" height="28" rx="4" fill="#2e3b4e"/>
+  <rect x="158" y="38" width="24" height="42" rx="4" fill="#23574a"/>
+  <rect x="196" y="42" width="24" height="38" rx="4" fill="#26735d"/>
+  <rect x="234" y="30" width="24" height="50" rx="4" fill="#34d399"/>
+  <text x="44" y="36" fill="#8b95a5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">TRY · EUR · CZK</text>
+  <!-- Demo pill -->
+  <rect x="310" y="26" width="92" height="22" rx="11" fill="#1b1e25" stroke="#363c48"/>
+  <circle cx="324" cy="37" r="3.5" fill="#34d399"/>
+  <text x="334" y="41" fill="#f3f4f6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">DEMO</text>
+
+  <!-- Content -->
+  <text x="20" y="128" fill="#f3f4f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">gnsh-fin</text>
+  <text x="20" y="154" fill="#b4bcc8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">Privacy-first cashflow &amp; PFM decision engine.</text>
+  <text x="20" y="188" fill="#8b95a5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Next.js · Neon Postgres · Power BI</text>
+</svg>
