@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="580" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="cglow" cx="95%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="580" height="210" rx="16" fill="url(#cbg)"/>
+  <rect width="580" height="210" rx="16" fill="url(#cglow)"/>
+  <rect x="0.5" y="0.5" width="579" height="209" rx="15.5" stroke="#334155" stroke-opacity="0.7"/>
+  <rect x="28" y="0" width="90" height="3" rx="1.5" fill="#fb923c"/>
+
+  <!-- Badge -->
+  <rect x="444" y="24" width="108" height="24" rx="12" fill="#fb923c" fill-opacity="0.16" stroke="#fb923c" stroke-opacity="0.5"/>
+  <text x="498" y="40" text-anchor="middle" fill="#fb923c" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.4">PUBLIC • AGPL</text>
+
+  <!-- Title -->
+  <text x="28" y="48" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="750" letter-spacing="-0.5">gnsh-play</text>
+
+  <!-- Two crisp lines max -->
+  <text x="28" y="88" fill="#cbd5e1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">Native Windows x64 PS5 Remote Play client in Rust</text>
+  <text x="28" y="110" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">D3D11 / D3D12 / Vulkan, HDR10, DualSense USB haptics &amp; MKV</text>
+
+  <!-- Tags -->
+    <rect x="28" y="138" width="56" height="24" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="56.0" y="154" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">Rust</text>
+    <rect x="92" y="138" width="98" height="24" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="141.0" y="154" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">Direct3D12</text>
+    <rect x="198.0" y="138" width="67" height="24" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="231.4" y="154" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">Vulkan</text>
+    <rect x="272.8" y="138" width="59" height="24" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="302.3" y="154" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">HDR10</text>
+    <rect x="339.8" y="138" width="90" height="24" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="384.9" y="154" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">DualSense</text>
+
+  <!-- Footer -->
+  <text x="28" y="189" fill="#fb923c" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">github.com/Gnesh97/gnsh-play →</text>
+</svg>

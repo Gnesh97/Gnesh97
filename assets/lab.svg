@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="145" viewBox="0 0 1200 145" fill="none">
+  <rect width="1200" height="145" rx="16" fill="#0f172a" stroke="#334155" stroke-opacity="0.7"/>
+  <text x="28" y="32" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">PRIVATE LAB  •  ACTIVE R&amp;D</text>
+
+  <g transform="translate(28, 48)">
+    <rect width="218" height="72" rx="10" fill="#1e293b" fill-opacity="0.6" stroke="#334155"/>
+    <text x="16" y="30" fill="#f8fafc" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">gnsh-flight</text>
+    <text x="16" y="52" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">Hono • Expo • ONNX ML</text>
+  </g>
+
+  <g transform="translate(260, 48)">
+    <rect width="218" height="72" rx="10" fill="#1e293b" fill-opacity="0.6" stroke="#334155"/>
+    <text x="16" y="30" fill="#f8fafc" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">gnsh-frp</text>
+    <text x="16" y="52" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">SoloFRP • Gemini • d20</text>
+  </g>
+
+  <g transform="translate(492, 48)">
+    <rect width="218" height="72" rx="10" fill="#1e293b" fill-opacity="0.6" stroke="#334155"/>
+    <text x="16" y="30" fill="#f8fafc" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">gnsh-yt</text>
+    <text x="16" y="52" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">MV3 • FastAPI • FFmpeg</text>
+  </g>
+
+  <g transform="translate(724, 48)">
+    <rect width="218" height="72" rx="10" fill="#1e293b" fill-opacity="0.6" stroke="#334155"/>
+    <text x="16" y="30" fill="#f8fafc" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">gnsh-surv</text>
+    <text x="16" y="52" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">Godot 4.7 • 3D Card Game</text>
+  </g>
+
+  <g transform="translate(956, 48)">
+    <rect width="216" height="72" rx="10" fill="#1e293b" fill-opacity="0.6" stroke="#334155"/>
+    <text x="16" y="30" fill="#f8fafc" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">gnsh-city</text>
+    <text x="16" y="52" fill="#94a3b8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">FiveM city_core bus</text>
+  </g>
+</svg>
