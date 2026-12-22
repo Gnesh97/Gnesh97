@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/Gnesh99"><img src="https://img.shields.io/badge/X-@Gnesh99-14161b?style=flat-square&logo=x&logoColor=f3f4f6" alt="X" /></a>
+  <a href="https://x.com/gnesh97"><img src="https://img.shields.io/badge/X-@gnesh97-14161b?style=flat-square&logo=x&logoColor=f3f4f6" alt="X" /></a>
   <a href="https://orbatrip.app/"><img src="https://img.shields.io/badge/orbatrip.app-38bdf8?style=flat-square" alt="orbatrip.app" /></a>
   <a href="https://gnsh-fin-demo.vercel.app"><img src="https://img.shields.io/badge/gnsh--fin_demo-34d399?style=flat-square" alt="gnsh-fin demo" /></a>
   <a href="https://github.com/Gnesh97/gnsh-blackout"><img src="https://img.shields.io/badge/blackout-1b1e25?style=flat-square" alt="gnsh-blackout" /></a>
