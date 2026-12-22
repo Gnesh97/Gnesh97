@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://x.com/Gnesh99"><img src="https://img.shields.io/badge/X-@Gnesh99-111113?style=flat-square&logo=x&logoColor=fafafa" alt="X" /></a>
-  <a href="https://gnsh-fin-demo.vercel.app"><img src="https://img.shields.io/badge/gnsh--fin-live_demo-fafafa?style=flat-square&logo=vercel&logoColor=09090b" alt="gnsh-fin live demo" /></a>
+  <a href="https://orbatrip.app/"><img src="https://img.shields.io/badge/orbatrip.app-live-fafafa?style=flat-square" alt="orbatrip.app" /></a>
+  <a href="https://gnsh-fin-demo.vercel.app"><img src="https://img.shields.io/badge/gnsh--fin-live_demo-111113?style=flat-square&logo=vercel&logoColor=fafafa" alt="gnsh-fin live demo" /></a>
   <a href="https://github.com/Gnesh97?tab=repositories&type=public"><img src="https://img.shields.io/badge/repos-11_public-111113?style=flat-square&logo=github&logoColor=fafafa" alt="Public repositories" /></a>
 </p>
 
@@ -45,5 +46,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/index-private.svg" alt="Private repositories" width="100%" />
+  <a href="https://orbatrip.app/">
+    <img src="./assets/index-private.svg" alt="Private repositories" width="100%" />
+  </a>
 </p>

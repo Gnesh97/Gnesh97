@@ -3,7 +3,7 @@
   <text x="36" y="38" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2">Private repositories</text>
   <text x="1164" y="38" text-anchor="end" fill="#8f8f99" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">in development</text>
   <line x1="36" y1="50" x2="1164" y2="50" stroke="#27272a" stroke-width="1"/>
-    <text x="36" y="76" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">gnsh-flight</text><text x="36" y="96" fill="#8f8f99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5">Hono, Expo, ONNX</text>
+    <text x="36" y="76" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">gnsh-flight</text><text x="36" y="96" fill="#8f8f99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5">orbatrip.app (live)</text>
   <line x1="248" y1="62" x2="248" y2="96" stroke="#27272a" stroke-width="1"/>
   <text x="264" y="76" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">gnsh-frp</text><text x="264" y="96" fill="#8f8f99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5">SoloFRP, Gemini, d20</text>
   <line x1="476" y1="62" x2="476" y2="96" stroke="#27272a" stroke-width="1"/>
